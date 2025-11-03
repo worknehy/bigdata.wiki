@@ -1,4 +1,4 @@
-# VM Setup Summary
+# BigData Sandbox for Data Engineering, Analytics, and ML - VM Setup Summary
 
 This virtual machine is configured for hands-on big data and analytics experiments using the following technologies:
 
